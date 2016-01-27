@@ -1,1 +1,1 @@
-[js千分位表示法,更新至五种](thousands)
+[js千分位表示法,更新至五种](https://github.com/hhfu001/hhfu001/wiki/js%E5%8D%83%E5%88%86%E4%BD%8D%E8%A1%A8%E7%A4%BA%E6%B3%95)
